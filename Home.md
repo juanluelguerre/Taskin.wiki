@@ -1,4 +1,4 @@
 Welcome to the Taskin wiki!
 
-[Pagina 2](Pagina2)
+[Pagina 2](Pagina-2)
 
